@@ -24,6 +24,8 @@ Older versions are available under [Releases](https://github.com/MisterMax50/Sig
 
 - **Pen & eraser** – write and draw with mouse, pen and touch; pen presets, color palettes, hatching
 - **Shape recognition** – draw roughly, SigmaNotes turns it into clean lines, circles and polygons; ruler and template for snapping
+- **Make space** – right-click on a page, drag the handle on the line down and confirm with ✓: everything of your own below the line moves down and the page grows as needed (text markings stay on their text)
+- **Tables** – drag out a grid to write in, resize rows and columns, insert and delete them; the content moves along
 - **Measure & dimension** – measure distances, angles and slopes and place them as dimensions on the page
 - **Search & text recognition** – full-text search and OCR for scanned pages
 - **Multiple documents** – tabs, library, recent files, bookmarks, page preview
@@ -74,6 +76,8 @@ Zeigt Windows beim Öffnen eine Warnung, ist das normal: auf „Weitere Informat
 
 - **Stift & Radierer** – schreiben und zeichnen mit Maus, Stift und Touch; Stiftvorgaben, Farbpaletten, Schraffur
 - **Formen erkennen** – grob zeichnen, SigmaNotes macht saubere Linien, Kreise und Vielecke daraus; Lineal und Schablone zum Einrasten
+- **Platz schaffen** – Rechtsklick auf die Seite, den Griff auf der Linie nach unten ziehen und mit ✓ bestätigen: alles Eigene unter der Linie rückt nach unten, die Seite wird bei Bedarf länger (Textmarkierungen bleiben auf ihrem Text)
+- **Tabellen** – Raster zum Hineinschreiben aufziehen, Zeilen und Spalten verschieben, einfügen und löschen; der Inhalt wandert mit
 - **Messen & Bemaßen** – Strecken, Winkel und Neigungen messen und als Bemaßung in die Seite setzen
 - **Suchen & Texterkennung** – Volltextsuche und OCR für eingescannte Seiten
 - **Mehrere Dokumente** – Tabs, Bibliothek, zuletzt geöffnete Dateien, Lesezeichen, Seitenvorschau
