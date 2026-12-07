@@ -37,7 +37,7 @@ Extra modules for specific fields – pick only what you need, add or remove the
 
 | Add-on | Contents |
 |---|---|
-| **Math** | Formulas (LaTeX), 2D/3D coordinate systems with functions, surfaces and space curves |
+| **Math** | Formulas (LaTeX), 2D/3D coordinate systems with functions, surfaces and space curves, scientific calculator |
 | **Electrical engineering** | IEC/DIN and ANSI circuit symbols, wires with junctions, searchable component catalog |
 | **Music** | Clefs, notes, rests, accidentals, time signatures – they snap to the staff lines |
 
@@ -89,7 +89,7 @@ Zusatzmodule für Fachgebiete – einzeln wählbar, jederzeit nachinstallierbar:
 
 | Addon | Inhalt |
 |---|---|
-| **Mathe** | Formeln (LaTeX), 2D-/3D-Koordinatensysteme mit Funktionen, Flächen und Raumkurven |
+| **Mathe** | Formeln (LaTeX), 2D-/3D-Koordinatensysteme mit Funktionen, Flächen und Raumkurven, wissenschaftlicher Taschenrechner |
 | **Elektrotechnik** | Schaltzeichen nach IEC/DIN und ANSI, Leitungen mit Knotenpunkten, Bauteil-Katalog |
 | **Musik** | Notenschlüssel, Noten, Pausen, Vorzeichen, Taktarten – rasten auf den Notenlinien ein |
 | **Diagramme** | Flussdiagramme und Mindmaps: Formen mit Text, Verbinder (gerade, rechtwinklig, geschwungen, mit Pfeilen), die beim Verschieben mitwandern |
